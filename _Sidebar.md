@@ -1,5 +1,6 @@
   * [Home](https://github.com/robert5974/intelligent-auto/wiki/Home)
   * [Building](https://github.com/robert5974/intelligent-auto/wiki/Building)
+  * [Running](https://github.com/robert5974/intelligent-auto/wiki/Running)
   * [Usage](https://github.com/robert5974/intelligent-auto/wiki/Usage)
     * [Tutorial mode](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Init-mode)
