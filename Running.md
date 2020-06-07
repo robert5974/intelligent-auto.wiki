@@ -1,5 +1,3 @@
-### Running
-
 Building the IA Dash will create the ```ia``` binary in <build folder>/bin/.  
 Depending on what you're running it on, you may need to make some adjustments to your system.
 
