@@ -1,10 +1,12 @@
   * [Home](https://github.com/robert5974/intelligent-auto/wiki/Home)
   * [Building](https://github.com/robert5974/intelligent-auto/wiki/Building)
   * [Running](https://github.com/robert5974/intelligent-auto/wiki/Running)
-  * [Usage](https://github.com/robert5974/intelligent-auto/wiki/Usage)
-    * [Tutorial mode](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Command-line-modifiers)
+  * [UI](https://github.com/robert5974/intelligent-auto/wiki/UI)
+    * [OpenAuto Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-OpenAuto-Tab)
+    * [Media Player Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-MediaPlayer-Tab)
+    * [ODB-II Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-ODB-II-Tab)
+    * [App Launcher Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-App-Launcher-Tab)
+    * [Settings Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-Settings-Tab)
   * [Roadmap](https://github.com/robert5974/intelligent-auto/wiki/Roadmap)
 
 
