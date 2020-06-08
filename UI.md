@@ -11,7 +11,7 @@ There are currently **5** tabs:
 5. Settings
 
 The Tabs are defined further within the sidebar individually.
-![](docs/imgs/labeled_tabs_.png)
+![](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/labeled_tabs_.png)
 
 ## Control Buttons
 Within the bottom bar there are **3** control buttons and a small area for the Quick View.  The 3 buttons available are:
