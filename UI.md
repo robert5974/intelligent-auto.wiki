@@ -19,6 +19,8 @@ Within the bottom bar there are **3** control buttons and a small area for the Q
 2. Power Options (_Press once to power off the device_, _Press & hold for 2 seconds to reboot_)
 3. Close the application
 
+![](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/labeled_control_buttons.png)
+
 The **Quick View** is an optional area for the following slider bars:
 1. Volume
 2. Brightness
