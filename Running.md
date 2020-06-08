@@ -33,6 +33,7 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP=
 **Run the Application**
 
 `cd <build folder>/bin`
+
 `./ia`
 
 
