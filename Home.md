@@ -2,7 +2,7 @@
 
 Welcome to the Intelligent-Auto Wiki, the primary location for documentation.
 
-![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/IA_logo.png)
+![ia home](https://github.com/robert5974/intelligent-auto/blob/master//docs/imgs/IA_opendash_logo.png)
 
 **Please note:**
 
