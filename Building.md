@@ -32,28 +32,11 @@ sudo apt install <package>
 ```
 > **NOTE add multiple packages with a single space between**
 
-If you plan on using the Qt video library instead of the OMX library (i.e. not using a Raspberry Pi) you'll also most likely want to install the following packages:
+If you plan on using the Qt video library instead of the OMX library you'll also most likely want to install the following packages:
 
->> **The option to build with the Qt Video Library instead is available when using a Raspberry Pi 3 (or later) or another Linux device:**
+```sudo apt install qt5-default qml-module-qtquick2 qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins qml-module-qtquick* qml-module-qtmultimedia qml-module-qt-labs-settings qml-module-qt-labs-folderlistmodel libqt5xmlpatterns5-dev libqt5bluetooth5 qtconnectivity5-dev qml-module-qtbluetooth libqt5charts5 qml-module-qtcharts```
 
-*	libgstreamer1.0-0
-*	gstreamer1.0-plugins-base
-*	gstreamer1.0-plugins-good
-*	gstreamer1.0-plugins-bad
-*	gstreamer1.0-plugins-ugly
-*	gstreamer1.0-libav
-*	gstreamer1.0-doc
-*	gstreamer1.0-tools
-*	gstreamer1.0-x
-*	gstreamer1.0-alsa
-*	gstreamer1.0-gl
-*	gstreamer1.0-gtk3
-*	gstreamer1.0-qt5
-*	gstreamer1.0-pulseaudio
-```
-sudo apt install <package>
-```
-### NOTE add multiple packages with a single space between
+```sudo apt-get install build-essential protobuf-compiler libusb-1.0-0-dev libssl-dev openssl libglib2.0-dev libboost-dev libudev-dev libtag1-dev libprotobuf-dev libgstreamer1.0-dev gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa libgstreamer-plugins-base1.0-dev gstreamer1.0-pulseaudio libfaad-dev libfftw3-dev librtlsdr-dev libusb-1.0-0-dev mesa-common-dev libglu1-mesa-dev zlib1g-dev portaudio19-dev libsndfile1-dev libsamplerate0-dev bluez bluez-obexd pulseaudio-module-bluetooth qtconnectivity5-dev qml-module-qtbluetooth libkf5bluezqt-dev qml-module-org-kde-bluezqt qtbase5-private-dev libcanberra-dev libgconf2-dev libpulse-dev libmp3lame-dev libsoapysdr-dev libmpg123-dev```
 
 Raspberry Pi Specifically
 For a Raspberry Pi, you will also need to run the following commands to build the ilclient:
@@ -69,7 +52,7 @@ cd ~
 git clone https://github.com/rsjudka/intelligent-auto
 cd intelligent-auto
 ```
-It is assumed you have cloned this repo with all submodules and are in it’s root directory before moving on.  Pay close attention to the next steps as they are split between whether or not a raspberry pi is used.
+Pay close attention to the next steps as they are split between whether or not a raspberry pi is used.
 
 If NOT on a Raspberry Pi, use the following commands:
 ```
@@ -84,4 +67,9 @@ mkdir build
 cd build
 cmake -DRPI_BUILD=TRUE -DCMAKE_BUILD_TYPE=Release ../
 make
+```
+
+If building on a Raspberry Pi with qt-gstreamer, use the following cmake command instead:
+```
+cmake -DRPI_BUILD=True -DGST_BUILD=True -DCMAKE_BUILD_TYPE=Release ../
 ```
