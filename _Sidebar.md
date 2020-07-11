@@ -1,5 +1,8 @@
   * [Home](https://github.com/robert5974/intelligent-auto/wiki/Home)
   * [Building](https://github.com/robert5974/intelligent-auto/wiki/Building)
+    * [Raspberry Pi](https://github.com/robert5974/intelligent-auto/wiki/Raspberry Pi)
+    * [Qt-gstreamer](https://github.com/robert5974/intelligent-auto/wiki/Qt-gstreamer)
+    * [Packages](https://github.com/robert5974/intelligent-auto/wiki/Packages)
   * [Running](https://github.com/robert5974/intelligent-auto/wiki/Running)
   * [UI](https://github.com/robert5974/intelligent-auto/wiki/UI)
     * [OpenAuto Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-OpenAuto-Tab)
