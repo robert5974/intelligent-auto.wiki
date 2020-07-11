@@ -1,10 +1,18 @@
-Building the IA Dash will create the ```ia``` binary in <build folder>/bin/.  
+Building the IA Dash will create the ```ia``` binary in ~/intelligent-auto/bin/.  
 Depending on what you're running it on, you may need to make some adjustments to your system.
 
-Some things to consider when configuring your system:
-*	Utilize a desktop environment that supports transparency (consider using XFCE on Raspberry Pi)
+**Some things to consider when configuring your system:**
+*	Utilize the experimental gl driver with Fake KMS for qt-gstreamer usage (explained below)
 *	Set the background color to black and hide any desktop elements (icons, panel, dock, etc.)
 *	Set USB permissions (explained below)
+
+## Enable GL Driver on Raspberry Pi
+1. Open a terminal
+2. Run the following command:
+```
+sudo raspi-config
+```
+Using the arrow keys, Choose **Advanced Options > GL Driver > G2 GL (Fake KMS) OpenGL desktop driver with fake KMS > Ok > Finish > Reboot**
 
 ## Create Secure udev Rules
 
@@ -14,26 +22,27 @@ In order to use OpenAuto with Linux-based OS (i.e. RaspbianOS), a rule must be c
 
 1. Create secure udev rules for OpenAuto purposes by doing the following:
 
-`$ cd /etc/udev/rules.d`
-
-`$ sudo touch openauto.rules`
-
-`$ sudo nano openauto.rules`
+```
+cd /etc/udev/rules.d
+sudo nano openauto.rules
+```
+2. Copy and paste the below rule:
 
 SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP="plugdev"
 
-2. Copy and paste the above rule. 
 3. Save the file by pressing **Ctrl+x**, press **y** to accept the filename, then press **Enter**
 
 4. Reboot your device.
 
-**NOTE - This rule allows for any USB device to be opened in R/W mode by any app installed on the system. It is considered unsecure.**
+_**NOTE - This rule allows for any USB device to be opened in R/W mode by any app installed on the system. It is considered unsecure.**_
 
 
 **Run the Application**
 
-`cd <build folder>/bin`
+```
+cd ~/intelligent-auto/bin
 
-`./ia`
+./ia
+```
 
 
