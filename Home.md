@@ -2,7 +2,7 @@
 
 Welcome to the Intelligent-Auto Wiki, the primary location for documentation.
 
-![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo (colored).png)
+![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo-color-green.png)
 
 **Please note:**
 
