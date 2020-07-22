@@ -1,6 +1,36 @@
 The following list of packages were required to be installed to build Intelligent-Auto and the possible variations:
 
- * alsa-utils
+*       alsa-utils 
+*       protobuf-compiler 
+*       libusb-1.0-0-dev 
+*       libssl-dev openssl 
+*       libglib2.0-dev 
+*       libboost-dev 
+*       libudev-dev 
+*       libtag1-dev 
+*       libprotobuf-dev 
+*       libgstreamer1.0-dev 
+*       gstreamer1.0-plugins-base-apps 
+*       gstreamer1.0-plugins-bad 
+*       gstreamer1.0-libav 
+*       gstreamer1.0-alsa 
+*       libgstreamer-plugins-base1.0-dev 
+*       gstreamer1.0-pulseaudio 
+*       libfaad-dev 
+*       libfftw3-dev 
+*       librtlsdr-dev 
+*       libusb-1.0-0-dev 
+*       mesa-common-dev 
+*       libglu1-mesa-dev 
+*       zlib1g-dev 
+*       portaudio19-dev 
+*       libsndfile1-dev 
+*       libsamplerate0-dev 
+*       bluez 
+*       bluez-obexd 
+*       pulseaudio-module-bluetooth 
+*       qtconnectivity5-dev 
+
  * cmake
  * libboost-all-dev
  * libusb-1.0.0-dev
