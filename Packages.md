@@ -21,36 +21,10 @@ The following list of packages were required to be installed to build Intelligen
 *       pulseaudio
 *       librtaudio-dev
 *       librtaudio6
-*       libkf5bluezqt-dev 
-*       libtag1-dev
-
-
-
-
-libprotobuf-dev
-protobuf-c-compiler
-protobuf-compiler
-libqt5multimedia5
-libqt5multimedia5-plugins
-libqt5multimediawidgets5
-qtmultimedia5-dev
-libqt5bluetooth5
-libqt5bluetooth5-bin
-qtconnectivity5-dev
-pulseaudio
-librtaudio-dev
-librtaudio6
-libkf5bluezqt-dev
-libtag1-dev
+*       libkf5bluezqt-dev
 *       build-essential 
-*       protobuf-compiler 
-*       libusb-1.0-0-dev 
 *       libssl-dev openssl 
 *       libglib2.0-dev 
-*       libboost-dev 
-*       libudev-dev 
-*       libtag1-dev 
-*       libprotobuf-dev 
 *       libgstreamer1.0-dev 
 *       gstreamer1.0-plugins-base-apps 
 *       gstreamer1.0-plugins-bad 
@@ -61,7 +35,6 @@ libtag1-dev
 *       libfaad-dev 
 *       libfftw3-dev 
 *       librtlsdr-dev 
-*       libusb-1.0-0-dev 
 *       mesa-common-dev 
 *       libglu1-mesa-dev 
 *       zlib1g-dev 
@@ -72,8 +45,7 @@ libtag1-dev
 *       bluez-obexd 
 *       pulseaudio-module-bluetooth 
 *       qtconnectivity5-dev 
-*       qml-module-qtbluetooth 
-*       libkf5bluezqt-dev 
+*       qml-module-qtbluetooth
 *       qml-module-org-kde-bluezqt 
 *       qtbase5-private-dev 
 *       libcanberra-dev 
